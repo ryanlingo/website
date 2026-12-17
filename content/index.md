@@ -2,7 +2,7 @@
 title: Ryan Lingo
 description: I played poker for a living. Now I research applied AI and write about making better decisions when you don't have all the information.
 created: 2026-10-19
-modified: 2026-11-12
+modified: 2026-12-17
 enableToc: false
 ---
 
@@ -14,6 +14,7 @@ I'm **Ryan Lingo**, an applied AI research engineer and developer advocate at [9
 
 ## [[blog/index|Newest]]
 
+- [[from-walking-to-guiding|From Walking to Guiding]]
 - [[rethinking-ai-evaluation-through-human-ai-interaction|Rethinking AI Evaluation Through Human-AI Interaction]]
 - [[why-many-ai-agents-fail|Why Many AI Agents Fail]]
 - [[you-are-not-using-ai-enough|You Are Not Using AI Enough]]
@@ -26,6 +27,7 @@ I'm **Ryan Lingo**, an applied AI research engineer and developer advocate at [9
 
 ## [[tags/intelligence|Intelligence]]
 
+- [[from-walking-to-guiding|From Walking to Guiding]]
 - [[rethinking-ai-evaluation-through-human-ai-interaction|Rethinking AI Evaluation Through Human-AI Interaction]]
 - [[why-many-ai-agents-fail|Why Many AI Agents Fail]]
 - [[the-curation-problem|The Curation Problem]]
@@ -35,6 +37,7 @@ I'm **Ryan Lingo**, an applied AI research engineer and developer advocate at [9
 
 ## [[tags/thinking|Thinking]]
 
+- [[from-walking-to-guiding|From Walking to Guiding]]
 - [[why-many-ai-agents-fail|Why Many AI Agents Fail]]
 - [[what-do-we-mean-by-learning|What Do We Mean by Learning?]]
 - [[learning-through-uncertainty|Learning Through Uncertainty]]
@@ -44,6 +47,7 @@ I'm **Ryan Lingo**, an applied AI research engineer and developer advocate at [9
 
 ## [[tags/technology|Technology]]
 
+- [[from-walking-to-guiding|From Walking to Guiding]]
 - [[the-curation-problem|The Curation Problem]]
 - [[avoiding-research-traps|Avoiding Research Traps]]
 - [[building-resilient-ai-with-modular-output-decomposition|Building Resilient AI with Modular Output Decomposition]]
