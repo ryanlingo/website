@@ -14,6 +14,7 @@ A plain record of what changed on the site and when, newest first. Changes to th
 ## 2026-12-17
 
 - Added [[from-walking-to-guiding|From Walking to Guiding]], which first appeared on the 99P Labs blog.
+- Fixed empty space next to the table of contents on posts that opened with an image, and stopped quote boxes from running behind the table of contents.
 
 ## 2026-11-14
 

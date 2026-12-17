@@ -9,8 +9,6 @@ importance: 8
 tags: [intelligence/ai, thinking/problem-solving, philosophy]
 ---
 
-![Diagram titled "Why Many AI Agents Fail" showing information, e.g. documents, workflows, and model outputs, which is retrieved and judged by whether it is accurate, turned into knowledge by applying it to a goal, checking the result, and adjusting, and knowledge judged by whether it gets the task done](images/why-many-ai-agents-fail-1.png)
-
 LLMs make agents look easy to build. Many fail because teams treat knowledge as something to retrieve, when people have to make it.
 
 ## A ticket the recipe doesn’t cover
@@ -32,6 +30,8 @@ The knowledge that gets the plate out is made on the spot. The chef takes what t
 That’s the argument of this post. Teams treat their documents as knowledge, so they collect more documents and build better ways to retrieve them. I think documents hold information, and knowledge gets made when someone applies that information to a goal, checks the result, and adjusts. If that’s right, most of the work in building an agent is defining the problem and making the knowledge. Retrieval is a smaller part of the job than it looks.
 
 John Dewey was arguing something very close to this almost a century ago, and I argue his version fits LLM systems better than you’d expect. The rest of the post explains why the retrieval picture is so tempting, uses Dewey to make the case that knowledge is made, and ends with how you should be thinking about it instead.
+
+![Diagram titled "Why Many AI Agents Fail" showing information, e.g. documents, workflows, and model outputs, which is retrieved and judged by whether it is accurate, turned into knowledge by applying it to a goal, checking the result, and adjusting, and knowledge judged by whether it gets the task done](images/why-many-ai-agents-fail-1.png)
 
 ## The mirage of an easy solution
 

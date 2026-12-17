@@ -431,6 +431,29 @@ article {
     margin: 2rem 0 1rem 0;
   }
 
+  // The hover link icon sits outside the text flow, at the empty end of the heading,
+  // so it can't wrap onto a blank second line when the heading is narrow, e.g.
+  // beside the table of contents. H2 is right-aligned and H3 is left-aligned.
+  & h2,
+  & h3 {
+    position: relative;
+
+    & > a[role="anchor"] {
+      position: absolute;
+      top: 50%;
+      margin: 0;
+      transform: translateY(-50%);
+    }
+  }
+
+  & h2 > a[role="anchor"] {
+    left: 0;
+  }
+
+  & h3 > a[role="anchor"] {
+    right: 0;
+  }
+
   & h3 {
     overflow: hidden;
     text-transform: uppercase;
@@ -443,7 +466,9 @@ article {
     font-size: 1.1rem;
   }
 
+  // flow-root keeps the box beside a floated table of contents instead of behind it.
   & blockquote {
+    display: flow-root;
     border: 1px solid var(--lightgray);
     background: var(--highlight);
     padding: 0.75rem 1.25rem;

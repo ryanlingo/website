@@ -9,8 +9,6 @@ importance: 6
 tags: [thinking/problem-solving]
 ---
 
-![A learning loop for open-ended projects in three steps, effort with intention, feedback with honesty, and better strategy through experiment, which repeats](images/learning-through-uncertainty-1.png)
-
 I mentor teams working on open-ended technical capstone projects. They build software, hardware, AI systems, data products, dashboards, prototypes, and tools that are supposed to work in a real context.
 
 These projects rarely begin with a clean problem. A team might start with a prompt such as using AI to improve an experience, making sense of a messy dataset, designing a prototype for a real environment, or building a tool for a stakeholder. That kind of prompt is exciting because it feels real. It is also difficult because a team does not only have to solve a problem. It has to figure out what a problem is.
@@ -22,6 +20,8 @@ This is where growth mindset is often misunderstood. Growth mindset is not just 
 ![The learning loop in more detail, with the question for each step, and the two artifacts it produces, an Experiment Log that captures evidence and a Learning Field Guide that captures reusable lessons](images/learning-through-uncertainty-2.png)
 
 That is where planning comes in. By the end of this piece, I will share the two artifacts I ask teams to keep, an Experiment Log and a Learning Field Guide.
+
+![A learning loop for open-ended projects in three steps, effort with intention, feedback with honesty, and better strategy through experiment, which repeats](images/learning-through-uncertainty-1.png)
 
 ## A Problem With Planning
 

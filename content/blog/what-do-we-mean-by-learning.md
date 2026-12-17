@@ -9,9 +9,7 @@ importance: 7
 tags: [thinking, thinking/problem-solving]
 ---
 
-Many people say they value learning.
-
-They say failure is fine as long as they learn from it. They say teams should learn faster. They say organizations need a learning culture. But the more I hear the word, the less sure I am that we mean one thing by it.
+Many people say they value learning. They say failure is fine as long as they learn from it. They say teams should learn faster. They say organizations need a learning culture. But the more I hear the word, the less sure I am that we mean one thing by it.
 
 Part of the problem is that learning feels like a simple word. It sounds obvious. Everyone can use it. Nobody has to stop and define it.
 
