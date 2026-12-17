@@ -9,17 +9,15 @@ importance: 7
 tags: [intelligence/ai, technology/innovation, thinking/mental-models]
 ---
 
-*What maps can teach us about building AI systems*
-
-![A route drawn over contour lines, climbing through seven numbered points from a dotted path at point 1 to a target at point 7, with a dashed arc curving from point 7 back toward point 2](images/from-walking-to-guiding-1.png)
-
-*From walking to guiding*
-
 When a team says it’s “using AI,” that can mean almost anything. It might be one person who is good at prompting a chatbot. It might be a system that pulls live data, runs inside daily work, and improves as people correct it. Both are real, but they are far apart, and I’ve struggled to describe the distance between them.
 
 The analogy that has helped me most is maps. Over a long stretch of history, knowledge of how to get somewhere moved from one person’s memory into systems that update themselves while you drive. When I look at that history, I see seven fairly distinct levels. Each one adds something the level below it lacks, and each one runs into a limit that the next level exists to fix. I think AI systems are climbing the same ladder, much faster, and that knowing where a system sits on it says a lot about what to build next.
 
 We argued in an earlier post that [[you-are-not-using-ai-enough|most people still use AI near the bottom of what it can do]]. This essay is my attempt to describe the rest of the climb and to think through what changes at each step.
+
+![A route drawn over contour lines, climbing through seven numbered points from a dotted path at point 1 to a target at point 7, with a dashed arc curving from point 7 back toward point 2](images/from-walking-to-guiding-1.png)
+
+*From walking to guiding*
 
 ## Information and knowledge
 
