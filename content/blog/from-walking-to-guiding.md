@@ -35,15 +35,7 @@ Once I started separating the two, the ladder made more sense to me. At the bott
 
 Here is the whole ladder in one place. The rest of the essay works through it a level at a time.
 
-| Level | Example | What it adds | Where it falls short | How it's evaluated |
-| --- | --- | --- | --- | --- |
-| 1. Walk | A local who knows the trails by heart | **Experience.** Knowledge made by doing the work firsthand and tied directly to action. | The knowledge lives and dies with one person | The expert's own judgment, which nobody else can see |
-| 2. Tell | Spoken directions, trail blazes, cairns | **Transfer.** Information passes from one person to another. The listener still has to turn it into knowledge by acting on it. | The information needs the teller present, and degrades as it's retold | Anecdotes that travel with the advice |
-| 3. Draw | A hand-drawn map, a printed tourist map | **Persistence.** Information lives in an artifact that outlasts its author and can be copied and shared. | Each artifact follows its author's own rules, and copies spread errors | The author spot-checks their own artifact |
-| 4. Standardize | USGS topographic maps, a Rand McNally road atlas | **Trust.** Shared conventions make information readable and combinable by anyone, and measurement checks it against reality. | The information is static, and the reader still has to make all the knowledge | A shared test set checks information for accuracy |
-| 5. Digitize | MapQuest printouts, early Google Maps | **Computation.** The system starts making knowledge, turning information into an answer for a specific request. | The knowledge it makes ignores where you are and what's happening now | Automated tests run on every change and judge answers to each kind of request |
-| 6. Sense | Waze, the blue dot in Google Maps | **Awareness.** The knowledge the system makes fits the user's context and current conditions, and it improves as people use it. | The knowledge fits the request without knowing its purpose | Live monitoring, with user corrections feeding new test cases |
-| 7. Guide | A local guide who knows the roads and your plans | **Judgment.** The system makes knowledge together with the person, tied to their purpose, while leaving the choice with them. | It frames your choices by deciding which options to show, and leaning on it can weaken your own judgment | Human review of whether the person was helped to decide well |
+![Table titled "The seven levels" showing, for each level, an example, what it adds, where it falls short, and how it's evaluated, for 1. Walk (experience), 2. Tell (transfer), 3. Draw (persistence), 4. Standardize (trust), 5. Digitize (computation), 6. Sense (awareness), and 7. Guide (judgment), with the levels grouped as tacit knowledge, information moves out, and knowledge-making moves in](images/from-walking-to-guiding-3.png)
 
 ## Climbing the ladder
 

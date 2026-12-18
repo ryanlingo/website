@@ -14,6 +14,7 @@ A plain record of what changed on the site and when, newest first. Changes to th
 ## 2026-12-18
 
 - Added a section on prototypes, and how going from zero to one and then from one to n maps onto the seven levels, to [[from-walking-to-guiding|From Walking to Guiding]], and revised its closing advice on when to automate and when to guide.
+- Replaced the seven-levels table in [[from-walking-to-guiding|From Walking to Guiding]] with the new diagram from the Medium post.
 
 ## 2026-12-17
 
