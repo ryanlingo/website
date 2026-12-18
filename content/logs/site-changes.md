@@ -2,7 +2,7 @@
 title: Site changelog
 description: A dated record of changes to this site, newest first.
 created: 2026-11-05
-modified: 2026-12-17
+modified: 2026-12-18
 status: in progress
 confidence: certain
 importance: 2
@@ -10,6 +10,10 @@ tags: [technology]
 ---
 
 A plain record of what changed on the site and when, newest first. Changes to the wording of a page are listed only when they change what the page says.
+
+## 2026-12-18
+
+- Added a section on prototypes, and how going from zero to one and then from one to n maps onto the seven levels, to [[from-walking-to-guiding|From Walking to Guiding]], and revised its closing advice on when to automate and when to guide.
 
 ## 2026-12-17
 

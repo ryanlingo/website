@@ -2,7 +2,7 @@
 title: "From Walking to Guiding"
 description: "I use the history of maps, from walking a trail to asking a local guide, to describe seven levels of AI systems, what each level adds, where it falls short, and how evaluation changes at each step."
 created: 2026-12-17
-modified: 2026-12-17
+modified: 2026-12-18
 status: finished
 confidence: likely
 importance: 7
@@ -141,19 +141,45 @@ I’ve called this cluster of questions [[the-curation-problem|the curation prob
 
 At the sensing level, users stop being only readers and become sources. Waze got better because people drove with it open. That loop is powerful, and it also learns from whatever users do, including their shortcuts. If people routinely accept a mediocre answer because fixing it takes too long, the system may learn that the mediocre answer was fine. I’d treat feedback with the same suspicion as any other data source.
 
+## Prototypes and the ladder
+
+People who build AI apps often talk about going from zero to one and then from one to n. Zero to one means getting something to work at all. One to n means getting it to work for many people. The ladder gives a more precise way to see both moves, and it explains why so many prototypes stall after an impressive demo.
+
+![Table titled "Prototypes and the ladder" showing where zero to one and one to n fall on the seven levels, with stages zero (Walk), zero to one (Tell, Draw), one (Draw, though it looks higher), one to ten (Standardize), ten to n (Digitize, Sense), and n to better (Guide), and for each stage what it looks like and what moving on requires](images/from-walking-to-guiding-6.png)
+
+### Zero to one proves the knowledge
+
+A prototype proves that, for one kind of decision, a system can turn information into something useful. That is real and worth proving. Structurally, though, most prototypes sit low on the ladder. The builder is the Walk-level expert. They know which inputs work, how to phrase the request, and when the output is wrong. The prototype itself is a Draw-level artifact, a prompt plus hand-picked context and a few examples that look good. The builder curates what the model sees by hand, and the builder is the only eval.
+
+### Why demos look higher than they are
+
+A good demo can feel like level 6 or 7. The system seems to know the context and reason through a decision. What the audience doesn’t see is that the builder is acting as the local guide. They picked the trip, chose the inputs, and know which answers to trust. A demo is a hand-drawn map of one trip, shown while its author walks you through it. It can look like Waze while it’s built on a sketch.
+
+When I see an impressive prototype, I try to ask which rungs it is actually standing on and which ones the builder is supplying by being in the room.
+
+### One to n means building the rungs under the demo
+
+Going from one to n means strangers using the system, on inputs the builder never saw, over months while the world changes, without the builder present. Each of those conditions needs a level the prototype skipped. New users need the builder’s sense of when the system is wrong put into words. New inputs need Standardize, with a shared definition of correct and an eval set built from the demo’s examples. Running without the builder needs Digitize, with the workflow and its checks built into software. Working over time needs Sense, with live context, fresh information, and feedback from use.
+
+I don’t think one to n is a single move. It’s at least two. One to ten is getting a first team to use the system without you, and its hard part is Standardize. Ten to n is running it as a system inside everyday work, and its hard parts are Digitize and Sense. After that comes a third move, from n to better, where the question shifts from whether the system works for everyone to whether it helps each person decide well.
+
+### What this means at the prototype stage
+
+This framing changes what a prototype should try to prove. Before building, write down the decision the prototype supports and how you’d judge a good answer. If those sentences are hard to write, the demo won’t prove anything that scales. Save every example from the demo, especially the failures, because they are the seed of the eval set you’ll need at one to ten. And be honest about the distance between the demo and the product. It is usually the rungs between Draw and Sense, and Standardize is the one most likely to be skipped.
+
 ## What this means for building
 
-![Table titled "Start from the limitation" pairing each limitation with a next step, where work stops when one person is out (write it down), prompts drift and nobody knows what works (add schemas and shared evals), outputs are consistent but work is manual (build into software), right in general but wrong for this user (add live context and feedback), and answers the prompt but misses the point (co-create with purpose)](images/from-walking-to-guiding-6.png)
+![Table titled "Start from the limitation" pairing each limitation with a next step, where work stops when one person is out (write it down), prompts drift and nobody knows what works (add schemas and shared evals), outputs are consistent but work is manual (build into software), right in general but wrong for this user (add live context and feedback), and answers the prompt but misses the point (co-create with purpose)](images/from-walking-to-guiding-7.png)
 
 *Start from the limitation*
 
-If I had to compress all of this into advice, it would come down to three things.
+If I had to compress all of this into advice for someone building with AI, it would come down to three things.
 
-The first is to start from the limitation instead of the level. When work stops because one person is out, the system is at Walk or Tell, and the next step is getting that knowledge into words and then onto paper. When every team’s prompts look different and nobody knows which still work, it’s at Draw, and it needs standards and evals. When outputs are consistent but people still do the work by hand, it needs software. When answers are right in general and wrong for this user, it needs context and live data. When the system does what it was asked and misses the point, it needs purpose.
+The first is to start from the limitation instead of the level. It’s tempting to ask what level a system is at, but the more useful question is what keeps going wrong. When work stops because one person is out, the system is at Walk or Tell, and the next step is getting that knowledge into words and then onto paper. When every team’s prompts look different and nobody knows which still work, it’s at Draw, and it needs standards and evals. When outputs are consistent but people still do the work by hand, it needs software. When answers are right in general and wrong for this user, it needs context and live data. When the system does what it was asked and misses the point, it needs purpose.
 
-The second is not to skip standardization. Waze couldn’t have been built on hand-drawn sketches. I suspect this is where many agent projects stall. Teams go from saved prompts straight to autonomous agents without agreeing on inputs, outputs, or how to tell whether anything worked. Most of the organizational AI use I see still sits at the second and third levels, even when the conversation is about the sixth and seventh.
+The second is not to skip standardization. Waze couldn’t have been built on hand-drawn sketches, and agents can’t be built on a pile of personal prompts. I suspect this is where many agent projects stall. Teams go from saved prompts straight to autonomous agents without agreeing on inputs, outputs, or how to tell whether anything worked, and then they have no way to know whether the agent is helping. Much of the AI use I see still sits at the second and third levels, even when the conversation is about the sixth and seventh.
 
-The third is to aim for a guide over a self-driving car. Full autonomy is tempting, but people have good reasons to keep looking at the map. They look to choose where to go, to compare options, to understand the territory well enough to cope when the system fails, and to check that the route makes sense. I’d build systems that support all of those.
+The third is to know when to automate and when to guide. Plenty of work should simply be automated. If the task is well defined, the stakes are low, and a good answer looks the same for everyone, there’s no reason to ask anyone anything, the same way nobody needs a conversation about which exit to take on a familiar commute. A guide matters where purpose varies from person to person and a wrong turn is costly. In those cases, people have good reasons to keep looking at the map. They look to choose where to go, to compare options, to understand the territory well enough to cope when the system fails, and to check that the route makes sense. I’d build those systems to support all of that rather than hide it.
 
 ## Where I’m unsure
 
